@@ -1,0 +1,9 @@
+*.xls binary
+*.dll binary
+*.nb text
+*.for text
+*.dsp text
+*.dsw text
+*.m text
+*.asv text
+*.md text

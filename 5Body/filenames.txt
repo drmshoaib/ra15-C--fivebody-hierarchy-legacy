@@ -1,0 +1,23 @@
+21
+3000 10
+b1.txt r1.txt out1.txt
+b2.txt r2.txt out2.txt
+b3.txt r3.txt out3.txt
+b4.txt r4.txt out4.txt
+b5.txt r5.txt out5.txt
+b6.txt r6.txt out6.txt
+b7.txt r7.txt out7.txt
+b8.txt r8.txt out8.txt
+b9.txt r9.txt out9.txt
+b10.txt r10.txt out10.txt
+b11.txt r11.txt out11.txt
+b12.txt r12.txt out12.txt
+b13.txt r13.txt out13.txt
+b14.txt r14.txt out14.txt
+b15.txt r15.txt out15.txt
+b16.txt r16.txt out16.txt
+b17.txt r17.txt out17.txt
+b18.txt r18.txt out18.txt
+b19.txt r19.txt out19.txt
+b20.txt r20.txt out20.txt
+b21.txt r21.txt out21.txt

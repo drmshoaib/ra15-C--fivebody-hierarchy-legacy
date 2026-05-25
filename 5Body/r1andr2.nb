@@ -1,0 +1,134 @@
+(***********************************************************************
+
+                    Mathematica-Compatible Notebook
+
+This notebook can be used on any computer system with Mathematica 3.0,
+MathReader 3.0, or any compatible application. The data for the notebook 
+starts with the line of stars above.
+
+To get the notebook into a Mathematica-compatible application, do one of 
+the following:
+
+* Save the data starting with the line of stars above into a file
+  with a name ending in .nb, then open the file inside the application;
+
+* Copy the data starting with the line of stars above to the
+  clipboard, then use the Paste menu command inside the application.
+
+Data for notebooks contains only printable 7-bit ASCII and can be
+sent directly in email or through ftp in text mode.  Newlines can be
+CR, LF or CRLF (Unix, Macintosh or MS-DOS style).
+
+NOTE: If you modify the data for this notebook not in a Mathematica-
+compatible application, you must delete the line below containing the 
+word CacheID, otherwise Mathematica-compatible applications may try to 
+use invalid cache data.
+
+For more information on notebooks and Mathematica-compatible 
+applications, contact Wolfram Research:
+  web: http://www.wolfram.com
+  email: info@wolfram.com
+  phone: +1-217-398-0700 (U.S.)
+
+Notebook reader applications are available free of charge from 
+Wolfram Research.
+***********************************************************************)
+
+(*CacheID: 232*)
+
+
+(*NotebookFileLineBreakTest
+NotebookFileLineBreakTest*)
+(*NotebookOptionsPosition[      2661,         86]*)
+(*NotebookOutlinePosition[      3310,        109]*)
+(*  CellTagsIndexPosition[      3266,        105]*)
+(*WindowFrame->Normal*)
+
+
+
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+    \(\nClear\ All\), 
+    \(B =  .1; \nm1\  = 0.3; \nm2\  = \ 0.1; \nm0\  = \ 0.2; \nc0\  = \ 0.03; 
+    \nv1 = 1.5; \nv2\  = 1; \nstrm = OpenWrite["\<r26.txt\>"]\), 
+    \(For[r1\  = 0, r1 < 3, r1 = r1 +  .05; \n\t
+      For\ [r2\  = 0, \ r2 < 3, \ r2\  = r2 +  .05; \n
+        Module[{}, \n\t\t\t\t\t\t
+          If[r1\  != \ r2, \n\t\t
+            WriteString[strm, r1\n\t\t, "\< \>", v1, "\< \>", v2, "\< \>", 
+              r2, "\< \>", m1, "\< \>", m2, "\< \>", m0, "\< \>", c0, 
+              "\<\n\>"]\n\t\t\t\t]\n\t]\n\t]\n\t]\n\), 
+    \(Close\ [strm]\)}], "Input"],
+
+Cell[BoxData[
+    \(All\ Clear\)], "Output"],
+
+Cell[BoxData[
+    \(OutputStream["r26.txt", 18]\)], "Output"],
+
+Cell[BoxData[
+    \("r26.txt"\)], "Output"]
+}, Open  ]],
+
+Cell[BoxData[
+    \(\ \ \ \ \ \)], "Input"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+    \(1\  != 1\)], "Input"],
+
+Cell[BoxData[
+    \(False\)], "Output"]
+}, Open  ]]
+},
+FrontEndVersion->"Microsoft Windows 3.0",
+ScreenRectangle->{{0, 1024}, {0, 703}},
+WindowSize->{668, 358},
+WindowMargins->{{2, Automatic}, {Automatic, 5}}
+]
+
+
+(***********************************************************************
+Cached data follows.  If you edit this Notebook file directly, not using
+Mathematica, you must remove the line containing CacheID at the top of 
+the file.  The cache data will then be recreated when you save this file 
+from within Mathematica.
+***********************************************************************)
+
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+
+(*NotebookFileOutline
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[1731, 51, 591, 11, 450, "Input"],
+Cell[2325, 64, 44, 1, 29, "Output"],
+Cell[2372, 67, 61, 1, 29, "Output"],
+Cell[2436, 70, 43, 1, 29, "Output"]
+}, Open  ]],
+Cell[2494, 74, 43, 1, 30, "Input"],
+
+Cell[CellGroupData[{
+Cell[2562, 79, 41, 1, 30, "Input"],
+Cell[2606, 82, 39, 1, 29, "Output"]
+}, Open  ]]
+}
+]
+*)
+
+
+
+
+(***********************************************************************
+End of Mathematica Notebook file.
+***********************************************************************)
+

@@ -1,0 +1,32 @@
+# Visual C++ / Developer Studio generated files
+Debug/
+Release/
+*.obj
+*.pdb
+*.PDB
+*.pch
+*.idb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.ncb
+*.opt
+*.plg
+
+# Generated batch outputs
+out*.txt
+ki.txt
+stares.txt
+
+# Keep the one archival runtime DLL documented in the README.
+*.dll
+!5bodyintrest2.dll
+
+# Editor / OS noise
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
